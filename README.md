@@ -102,6 +102,4 @@ games with fewer moves.
 - Implement more advanced winning strategies
 - Compare AI performance on different board sizes
 
-## Author
 
-Your Name
